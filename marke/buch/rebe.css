@@ -374,3 +374,8 @@ html.js.warte body{visibility:hidden;animation:zeigen 0s 2s forwards}
   .wo>span{transform:none!important;transition:none!important}
   .bu{filter:none!important;opacity:1!important;transform:none!important;transition:none!important}
 }
+/* Prüfpunkt 48 (23.12.2026): dunkler Grund hinter jedem Kartenfoto, damit beim Kippen und Hereinfedern keine helle Kante aufblitzt */
+.k3__b{background:#14100e}
+/* Abschnitt Tapete: nur die zwei Kacheln kräftiger (Robert 23.12.2026), Titel, Fuss und Flächen behalten die feine Tapete */
+.tap__f--dunkel{background-image:url(../../assets/img/tapete-kachel-dunkel.webp)}
+.tap__f--hell{background-image:url(../../assets/img/tapete-kachel-hell.webp)}
