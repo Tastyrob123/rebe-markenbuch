@@ -367,3 +367,10 @@ html.js.warte body{visibility:hidden;animation:zeigen 0s 2s forwards}
 .titel__lead{margin-top:clamp(12px,2vh,24px)}
 .regel__f .schutz{max-width:300px}
 @media (max-width:620px){.titel__w{width:min(560px,84vw)}}
+/* Handy (Robert 23.12.2026: «warum ist das so ruckelig auf dem handy beim scrollen?»): pro Bildschirm liefen 50 bis 250 Bewegungen
+   gleichzeitig (jedes Wort und jeder Buchstabe einzeln, Buchstaben mit Weichzeichner). Auf dem Handy kommt der Text als Ganzes mit seinem
+   Abschnitt herein, Wörter und Buchstaben bewegen sich nicht mehr einzeln. */
+@media (max-width:760px),(hover:none) and (pointer:coarse){
+  .wo>span{transform:none!important;transition:none!important}
+  .bu{filter:none!important;opacity:1!important;transform:none!important;transition:none!important}
+}
